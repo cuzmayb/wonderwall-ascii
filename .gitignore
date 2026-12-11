@@ -1,0 +1,8 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+.ignore
+
+# 저작권이 있는 영상은 올리지 않는다. 각자 가진 영상을 경로로 넘긴다.
+*.mp4
+.DS_Store
+__pycache__/
